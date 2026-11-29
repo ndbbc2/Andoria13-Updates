@@ -1,14 +1,17 @@
 {
   "schemaVersion": 1,
   "packageName": "com.tqs.studio",
-  "published": false,
-  "versionCode": 0,
-  "versionName": "",
-  "releaseTag": "",
+  "published": true,
+  "versionCode": 1003,
+  "versionName": "0.2-ci.1003",
+  "releaseTag": "andoria13-v1003",
+  "releaseNotes": "Andoria13 0.2-ci.1003",
+  "signingCertificateSha256": "3f0389b2eb668b679943a5523aa79d36c24942a39da1e79341bb63f0a591daee",
+  "publishedAt": "2026-11-29T08:24:21Z",
   "fullApk": {
-    "url": "",
-    "sha256": "",
-    "size": 0
+    "url": "https://github.com/ndbbc2/Andoria13-Updates/releases/download/andoria13-v1003/Andoria13-1003.apk",
+    "sha256": "d3c6e19143fdb4c257989278f41f2ff49355157d72e8ff8ab7809991e1c66803",
+    "size": 59603716
   },
   "deltaChain": []
 }
